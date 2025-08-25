@@ -1,3 +1,4 @@
 hubspot-backup
 .DS_Store
 .env
+config.yaml
